@@ -6,7 +6,7 @@ A simple web project that creates a realistic snow effect on your webpage using 
 
 ## Demo
 
-You can see the snow falling in action by opening `index.html` in your browser.
+You can see the snow falling in action by opening https://snow-effect-orpin.vercel.app/ in your browser.
 
 ---
 
@@ -16,8 +16,3 @@ You can see the snow falling in action by opening `index.html` in your browser.
 - Randomized snowflake sizes, positions, and fall speeds
 - Uses the **Snowburst One** font for headings
 - Lightweight and easy to integrate into any webpage
-
-
-## Demo
-
--- Vercel https://snow-effect-orpin.vercel.app/
